@@ -1,6 +1,6 @@
 <div align="center">
 
-```
+```text
 ██╗  ██╗ █████╗ ████████╗██╗███╗   ███╗    ███╗   ███╗ █████╗ ██╗      █████╗ ██╗  ██╗
 ██║  ██║██╔══██╗╚══██╔══╝██║████╗ ████║    ████╗ ████║██╔══██╗██║     ██╔══██╗██║ ██╔╝
 ███████║███████║   ██║   ██║██╔████╔██║    ██╔████╔██║███████║██║     ███████║█████╔╝ 
@@ -9,196 +9,252 @@
 ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝╚═╝     ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-### Java Backend Engineer · AI Systems · Spring Boot
+### Founding Engineer · Backend Systems · Applied AI
 
-**B.Tech Information Technology · Graduating 2028 · India**
+`B.Tech IT (2028)` · `Indore, India` · `Open to Internships & Collaborations`
 
-![Java](https://img.shields.io/badge/Java-Primary-%23378ADD?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-%236DB33F?style=flat-square&logo=springboot&logoColor=white)
-![AI Systems](https://img.shields.io/badge/AI_Systems-Building-%231D9E75?style=flat-square&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Open_to_internships-%23BA7517?style=flat-square)
+<br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-hatim--porfolio.vercel.app-%235865F2?style=flat-square&logo=vercel&logoColor=white)](https://hatim-porfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hatim-malak-8ba254279/)
-[![Email](https://img.shields.io/badge/Email-%23EA4335.svg?style=flat-square&logo=gmail&logoColor=white)](mailto:hatim05042006@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=flat-square&logo=github&logoColor=white)](https://github.com/Hatim-Malak)
+[![Portfolio](https://img.shields.io/badge/Portfolio-hatim--porfolio.vercel.app-FFFFFF?style=for-the-badge&logo=vercel&logoColor=FFFFFF&labelColor=000000)](https://hatim-porfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-111111?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=000000)](https://www.linkedin.com/in/hatim-malak-8ba254279/)
+[![Email](https://img.shields.io/badge/Email-Reach_Out-111111?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=000000)](mailto:hatim05042006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Hatim--Malak-111111?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=000000)](https://github.com/Hatim-Malak)
+
+<br/>
+
+![Java](https://img.shields.io/badge/Java-Primary-111111?style=flat-square&logo=openjdk&logoColor=FFFFFF&labelColor=000000)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-111111?style=flat-square&logo=springboot&logoColor=FFFFFF&labelColor=000000)
+![FastAPI](https://img.shields.io/badge/FastAPI-AI_Services-111111?style=flat-square&logo=fastapi&logoColor=FFFFFF&labelColor=000000)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Data-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF&labelColor=000000)
+![Docker](https://img.shields.io/badge/Docker-Infra-111111?style=flat-square&logo=docker&logoColor=FFFFFF&labelColor=000000)
+![Profile Views](https://komarev.com/ghpvc/?username=Hatim-Malak&color=111111&labelColor=000000&style=flat-square&label=VIEWS)
 
 </div>
 
 ---
 
-## `whoami`
+## `01 // whoami`
 
 ```java
-public class HatimMalak {
+public final class HatimMalak {
 
-    String role      = "Backend Engineer & AI Enthusiast";
-    String[] stack   = {"Spring Boot", "Java", "Python (AI)", "JavaScript"};
-    String building  = "Scalable backends + AI-powered pipelines";
-    String portfolio = "https://hatim-porfolio.vercel.app/";  // → the full picture
-    String mantra    = "My magic is never giving up.";        // Asta — Black Clover
-    String status    = "Open to collaborations & internships";
+    String role      = "Founding Engineer @ CollZap · Backend & AI Engineer";
+    String[] core    = {"Java", "Spring Boot", "Node.js", "Python", "FastAPI", "React"};
+    String infra     = "PostgreSQL · JWT Auth · AWS EC2 · Docker · Nginx · CI/CD · k6";
+    String ai        = "LangChain · LangGraph · RAG · Vector Search · CrewAI";
+    String portfolio = "https://hatim-porfolio.vercel.app/";
+    String mantra    = "My magic is never giving up.";
 
     public static void main(String[] args) {
-        System.out.println("Let's build something that matters.");
+        System.out.println("Backend durability first. Intelligence layered cleanly on top.");
     }
 }
 ```
 
-I engineer **production-grade Java backends** with Spring Boot and am actively building the bridge to **AI-powered architectures** — from REST APIs and microservices to vector-search pipelines and local AI agents.
-
-The thesis is simple: the next generation of backend isn't just serving data — it's serving **intelligence**.
+> I design **production backend services** (Java/Spring Boot & Node.js) and integrate **applied AI pipelines** as reliable, testable systems—from stateless auth and PostgreSQL schemas to containerized EC2 deployments and Grafana k6 load testing.
 
 ---
 
-## Portfolio
-
-<div align="center">
-
-### → [hatim-porfolio.vercel.app](https://hatim-porfolio.vercel.app/)
-
-</div>
-
-> The README gives you the overview. The portfolio shows you the work — projects, design thinking, and how I build end-to-end. If you want to know what I'm actually capable of, that's the place to look.
-
----
-
-## Tech Arsenal
+## `02 // experience`
 
 <table>
 <tr>
-<td valign="top" width="33%">
+<td valign="top" width="50%">
 
-**Languages**
-```
+### `01` · Founding Engineer — [CollZap](https://collzap.com)
+`2026 — Present · India`
+
+- Building and maintaining a production campus networking platform with **React, Java, Spring Boot & PostgreSQL** (verification, peer matching, profiles, real-time chat)
+- Engineered **REST APIs, JWT auth & refresh token workflows**
+- Managing **AWS EC2, Docker, Nginx & automated CI/CD** pipelines
+- Running **Grafana k6** load tests to isolate bottlenecks and optimize API latency
+
+</td>
+<td valign="top" width="50%">
+
+### `02` · Trainee Intern — Parakozm
+`Sep 2025 — Oct 2025 · Full Stack Web Development`
+
+- Built responsive **React** interfaces paired with **Node.js & Express.js** backend services
+- Integrated REST APIs and database workflows across production features
+- Collaborated on UI responsiveness and end-to-end usability improvements
+
+</td>
+</tr>
+</table>
+
+---
+
+## `03 // technical_stack`
+
+<table>
+<tr>
+<td valign="top" width="33.3%">
+
+#### Languages & Core
+```text
 Java          ████████████  Primary
-Python        ████████░░░░  AI Layer
-JavaScript    █████░░░░░░░  Frontend
-C++           ████░░░░░░░░  DSA
+Python        ██████████░░  AI / FastAPI
+JavaScript    █████████░░░  Full Stack
+C++ / C       ██████░░░░░░  Systems / DSA
 ```
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="33.3%">
 
-**Backend & APIs**
-```
-Spring Boot         ✦ Core
-Spring Security     ✦ Auth
-REST / JPA          ✦ APIs
-MongoDB / MySQL     ✦ Data
-JWT / Cookies       ✦ Sessions
+#### Backend, Data & Infra
+```text
+Spring Boot       ■ Core Services
+Node / Express    ■ REST / Realtime
+PostgreSQL/MySQL  ■ Relational Data
+JWT & Cookies     ■ Auth & Sessions
+Docker / Nginx    ■ AWS EC2 / CI/CD
+Grafana k6        ■ Load Testing
 ```
 
 </td>
-<td valign="top" width="33%">
+<td valign="top" width="33.3%">
 
-**AI / ML Layer**
-```
-LangChain           ◈ Chains
-Vector Embeddings   ◈ Search
-HuggingFace         ◈ Models
-Local AI Workflows  ◈ Offline
+#### AI & Frontend
+```text
+LangChain         ◆ RAG & Tools
+LangGraph         ◆ Stateful Agents
+LangSmith / Crew  ◆ Eval & Multi-Agent
+Vector Search     ◆ Local & Cloud
+React / Tailwind  ◆ Responsive UI
+Socket.IO / WS    ◆ Live Streams
 ```
 
 </td>
 </tr>
 </table>
 
-**Frontend (when needed)**
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
-![Zustand](https://img.shields.io/badge/Zustand-%2320232a.svg?style=flat-square&logo=react&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-%23671ddf.svg?style=flat-square&logo=axios&logoColor=white)
-
----
-
-## Projects
-
-### Crumbs — Local-First AI Assistant
-> *Semantic search for your files and codebase. No cloud. No latency. Yours.*
-
-**What it does:**
-- **Vector embeddings** for semantic file & code search — find what you *mean*, not just what you type
-- Built for **offline AI workflows** with a minimal memory footprint
-- Performance-first architecture designed to run on any local machine
-
-**Why it matters:** Most AI search tools phone home. Crumbs keeps everything on your machine — private, fast, and yours.
-
-`Python` `LangChain` `Vector Embeddings` `Semantic Search` `Offline AI` `HuggingFace`
-
----
-
-### MERN E-Commerce Platform
-> *Full-stack store with real auth, real state, real engineering.*
-
-**What it does:**
-- **JWT + Cookie-based authentication** — secure, stateless, production-ready
-- **Global state management** with Zustand — clean architecture, zero prop drilling
-- Product catalog, cart management, and category-based search
-
-**What I learned:** Auth is easy to get wrong and painful to fix later. Building this properly — stateless tokens + server-side cookie hygiene — rewired how I think about API security.
-
-`React` `Node.js` `Express` `MongoDB` `Zustand` `JWT`
-
----
-
-## Current Focus & Roadmap
-
-```
-2025  ──▶  Spring Boot fundamentals (REST, Security, JPA)        ✓ done
-           Python AI integration — LangChain, vector search      ◑ in progress
-           React frontend — state management, auth flows          ✓ done
-
-2026  ──▶  [ ] Advanced Backend Architecture & Microservices
-           [ ] AI Agent Orchestration (Java + Python hybrid)
-           [ ] System Design & Performance Engineering
-           [ ] Open-Source Contributions
-```
-
-> **Why this sequence:** Backend depth before AI breadth. An AI system is only as solid as its backbone.
-
----
-
-## How I Think
-
-I don't just write code — I think in systems.
-
-Every project starts with a question: *what breaks first at scale?* That's usually auth, state management, or the boundary between your app and external intelligence. I build those parts with extra care, then move fast everywhere else.
-
-Currently learning how to make Java and Python *talk well together* — treating the AI layer as a first-class service, not a script bolted to the side.
-
----
-
-## GitHub Stats
-
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Hatim-Malak&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&rank_icon=github)
-
-![Streak](https://github-readme-streak-stats.herokuapp.com?user=Hatim-Malak&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Hatim-Malak&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=6)
+![Java](https://img.shields.io/badge/Java-111111?style=flat-square&logo=openjdk&logoColor=FFFFFF)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-111111?style=flat-square&logo=springboot&logoColor=FFFFFF)
+![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFFFFF)
+![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=FFFFFF)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFFFFF)
+![Express](https://img.shields.io/badge/Express-111111?style=flat-square&logo=express&logoColor=FFFFFF)
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFFFFF)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=FFFFFF)
+![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFFFFF)
+![Nginx](https://img.shields.io/badge/Nginx-111111?style=flat-square&logo=nginx&logoColor=FFFFFF)
+![Grafana k6](https://img.shields.io/badge/Grafana_k6-111111?style=flat-square&logo=grafana&logoColor=FFFFFF)
+![LangChain](https://img.shields.io/badge/LangChain-111111?style=flat-square&logo=langchain&logoColor=FFFFFF)
 
 </div>
 
 ---
 
-## Let's Build Something
+## `04 // selected_systems`
+
+<table>
+<tr>
+<td valign="top" width="50%">
+
+### `HatMind` — AI Coding & RAG Platform
+> *Multi-service conversational AI backed by Express, FastAPI & LangGraph.*
+
+- **Hybrid architecture:** `Express.js` core API paired with a dedicated `FastAPI` AI microservice
+- **Stateful orchestration:** `LangChain` + `LangGraph` conditional routing, summarization & retrieval pipelines
+- **Realtime UX:** Live updates and chat streams over `Socket.IO`
+
+`Node.js` `Express` `FastAPI` `Python` `LangChain` `LangGraph` `Socket.IO`
+
+</td>
+<td valign="top" width="50%">
+
+### `Crumbs` — Local-First AI Assistant
+> *Semantic search for files and codebases. No cloud. No latency.*
+
+- **Vector embeddings** for semantic retrieval — find what you *mean*, not just exact strings
+- **Offline-first workflow** engineered for minimal memory overhead on local hardware
+- Built around **private-by-default** indexing
+
+`Python` `LangChain` `HuggingFace` `Vector Embeddings` `Offline AI`
+
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
+
+### `MERN E-Commerce` — Full-Stack Store
+> *Production-minded auth, state hygiene, and REST API design.*
+
+- **JWT + HTTP-only cookie authentication** with clean session handling
+- **Global state with Zustand** — predictable store architecture without prop drilling
+- Full catalog, category filtering, and cart lifecycle
+
+`React` `Node.js` `Express` `MongoDB` `Zustand` `JWT`
+
+</td>
+<td valign="top" width="50%">
+
+### [`Interactive Portfolio`](https://hatim-porfolio.vercel.app/) — Web OS Playground
+> *Live Unix terminal emulator, AI WebSocket agent & 3D GitHub telemetry.*
+
+- **Interactive shell** (`help`, `about`, `skills`, `projects`, `contact`, `cd`) + live AI portfolio assistant
+- **Real-time GitHub stats** with interactive 2D/3D commit visualization
+- **Protected Admin & Turnstile Contact** backed by FastAPI
+
+`React` `Vite` `Tailwind` `Framer Motion` `Three.js` `WebSockets`
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
-Looking for **collaborations, internships, and open-source projects** — especially in backend systems and AI tooling.
+### `→` [Explore Live Projects & Interactive Terminal at hatim-porfolio.vercel.app](https://hatim-porfolio.vercel.app/)
 
-If you're working on something ambitious in those spaces, I want to hear about it.
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-See_My_Work-%235865F2?style=for-the-badge&logo=vercel&logoColor=white)](https://hatim-porfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-%230A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hatim-malak-8ba254279/)
-[![Email](https://img.shields.io/badge/Email-Reach_Out-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hatim05042006@gmail.com)
+</div>
 
 ---
 
-*"My magic is never giving up."* — Asta, Black Clover
+## `05 // engineering_ethos`
 
-![Profile Views](https://komarev.com/ghpvc/?username=Hatim-Malak&color=58a6ff&style=flat-square&label=Profile+Views)
+```text
+01. Reliability before hype    ──▶ Strong auth, clean schemas, and measurable load limits come first.
+02. Treat AI as a real service ──▶ Typed FastAPI boundaries, graph routing, and deterministic fallbacks.
+03. Ship & measure             ──▶ Dockerize, automate CI/CD, benchmark with k6, iterate in production.
+```
+
+---
+
+## `06 // github_telemetry`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hatim-Malak&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=a1a1aa&ring_color=ffffff&rank_icon=github" alt="Hatim Malak GitHub Stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hatim-Malak&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a1a1aa&langs_count=6" alt="Top Languages" />
+
+<br/><br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Hatim-Malak&hide_border=true&background=0a0a0a&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hatim-Malak&bg_color=0a0a0a&color=a1a1aa&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=true" alt="Contribution Graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's Build Something Meaningful
+
+Looking for **backend engineering internships, founding-team roles, and open-source collaborations**.
+
+[![Portfolio](https://img.shields.io/badge/Visit_Portfolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000)](https://hatim-porfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/hatim-malak-8ba254279/)
+[![Email](https://img.shields.io/badge/Email_Me-111111?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:hatim05042006@gmail.com)
+
+<br/>
+
+<sub><em>"My magic is never giving up."</em> — Asta, Black Clover</sub>
 
 </div>
