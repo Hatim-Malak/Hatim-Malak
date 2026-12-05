@@ -203,7 +203,7 @@ Socket.IO    ◆ Realtime
 <br/><br/>
 
 <a href="https://github.com/Hatim-Malak">
-  <img width="100%" src="./commit-graph.svg" alt="Hatim Malak Commit Heatmap" />
+  <img width="100%" src="./commit-graph.svg?v=scan" alt="Hatim Malak Commit Heatmap" />
 </a>
 
 </div>
