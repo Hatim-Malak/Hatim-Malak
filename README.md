@@ -57,16 +57,17 @@ public final class HatimMalak {
 
 ## `02 // technical_stack`
 
-<table>
+<table width="100%">
 <tr>
 <td valign="top" width="33.3%">
 
 #### Languages
 ```text
-Java      ███████ Core
-Python    ██████░ AI
-JS        █████░░ Web
-C++ / C   ████░░░ DSA
+// ---------------------------
+Java       ███████ Core
+Python     ██████░ AI
+JavaScript █████░░ Web
+C++ / C    ████░░░ DSA
 ```
 
 </td>
@@ -74,12 +75,13 @@ C++ / C   ████░░░ DSA
 
 #### Backend & Data
 ```text
-Spring Boot ■ Services
-Node / Exp  ■ REST API
-FastAPI     ■ AI APIs
-PostgreSQL  ■ SQL DB
-MongoDB     ■ NoSQL DB
-JWT / Auth  ■ Sessions
+// ---------------------------
+Spring Boot  ■ Services
+Node / Exp   ■ REST API
+FastAPI      ■ AI APIs
+PostgreSQL   ■ SQL DB
+MongoDB      ■ NoSQL DB
+JWT / Auth   ■ Sessions
 ```
 
 </td>
@@ -87,12 +89,13 @@ JWT / Auth  ■ Sessions
 
 #### AI & Frontend
 ```text
-LangChain  ◆ RAG/Tools
-LangGraph  ◆ Agents
-LangSmith  ◆ Tracing
-CrewAI     ◆ Multi-AI
-React / TW ◆ Frontend
-Socket.IO  ◆ Realtime
+// ---------------------------
+LangChain   ◆ RAG/Tools
+LangGraph   ◆ Agents
+LangSmith   ◆ Tracing
+CrewAI      ◆ Multi-AI
+React / TW  ◆ Frontend
+Socket.IO   ◆ Realtime
 ```
 
 </td>
