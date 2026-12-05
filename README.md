@@ -1,8 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:000000&height=175&section=header&text=HATIM%20MALAK&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20%7C%20Backend%20Engineer%20%7C%20Applied%20AI&descSize=16&descAlignY=69&animation=fadeIn" alt="Hatim Malak Banner" />
+<img width="100%" src="./hatim-banner.svg" alt="HATIM MALAK" />
 
-<br/><br/>
+### Full-Stack & Backend Engineer · Applied AI Systems
+
+<br/>
 
 `B.Tech IT (2028)` · `Indore, India` · `Open to Internships & Collaborations`
 
@@ -191,12 +193,12 @@ Socket.IO    ◆ Realtime
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=Hatim-Malak&hide_border=true&background=0a0a0a&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=Hatim-Malak&hide_border=true&background=000000&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
 
 <br/><br/>
 
 <a href="https://github.com/Hatim-Malak">
-  <img width="100%" src="https://ghchart.rshah.org/27272a/Hatim-Malak" alt="Hatim Malak Commit Heatmap" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hatim-Malak&bg_color=000000&color=a1a1aa&line=ffffff&point=ffffff&area_color=262626&title_color=ffffff&area=true&hide_border=true&custom_title=Commit%20Activity%20Graph" alt="Hatim Malak Commit Activity Graph" />
 </a>
 
 </div>
