@@ -1,0 +1,220 @@
+name: Update Commit Graph
+
+on:
+  schedule:
+    - cron: "0 */6 * * *" # Refresh every 6 hours
+  workflow_dispatch:      # Allows manual run from the Actions tab
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/commit-graph.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-graph:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Generate monochrome commit-graph.svg
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node << 'EOF'
+          const fs = require('fs');
+
+          const username = process.env.GH_USERNAME || 'Hatim-Malak';
+          const palette = ['#161b22', '#404040', '#737373', '#bfbfbf', '#ffffff'];
+          const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+          async function fetchFromProfilePage() {
+            const res = await fetch(`https://github.com/users/${username}/contributions`, {
+              headers: {
+                'User-Agent': 'commit-graph-action',
+                'Accept': 'text/html'
+              }
+            });
+            if (!res.ok) throw new Error(`Profile contributions HTTP ${res.status}`);
+            const html = await res.text();
+
+            const days = new Map();
+            const tagRe = /<(?:td|rect)\b[^>]*>/g;
+            let match;
+            while ((match = tagRe.exec(html)) !== null) {
+              const tag = match[0];
+              const dateMatch = tag.match(/data-date="(\d{4}-\d{2}-\d{2})"/);
+              const levelMatch = tag.match(/data-level="([0-4])"/);
+              if (dateMatch && levelMatch) {
+                days.set(dateMatch[1], Number(levelMatch[1]));
+              }
+            }
+
+            const totalMatch = html.match(/([\d,]+)\s+contributions?\s+in\s+the\s+last\s+year/i);
+            const totalLabel = totalMatch ? `${totalMatch[1]} contributions in the last year` : `github.com/${username}`;
+            return { entries: [...days.entries()], totalLabel };
+          }
+
+          async function fetchFromGraphQL() {
+            const levelMap = {
+              NONE: 0,
+              FIRST_QUARTILE: 1,
+              SECOND_QUARTILE: 2,
+              THIRD_QUARTILE: 3,
+              FOURTH_QUARTILE: 4
+            };
+            const query = `
+              query($login: String!) {
+                user(login: $login) {
+                  contributionsCollection {
+                    contributionCalendar {
+                      totalContributions
+                      weeks {
+                        contributionDays {
+                          date
+                          contributionLevel
+                        }
+                      }
+                    }
+                  }
+                }
+              }`;
+            const res = await fetch('https://api.github.com/graphql', {
+              method: 'POST',
+              headers: {
+                Authorization: `Bearer ${process.env.GH_TOKEN}`,
+                'Content-Type': 'application/json',
+                'User-Agent': 'commit-graph-action'
+              },
+              body: JSON.stringify({ query, variables: { login: username } })
+            });
+            if (!res.ok) throw new Error(`GraphQL HTTP ${res.status}`);
+            const json = await res.json();
+            const cal = json?.data?.user?.contributionsCollection?.contributionCalendar;
+            if (!cal) throw new Error('GraphQL contributionCalendar missing');
+
+            const entries = [];
+            for (const week of cal.weeks) {
+              for (const day of week.contributionDays) {
+                entries.push([day.date, levelMap[day.contributionLevel] ?? 0]);
+              }
+            }
+            const totalLabel = `${Number(cal.totalContributions).toLocaleString('en-US')} contributions in the last year`;
+            return { entries, totalLabel };
+          }
+
+          function buildSvg(entries, totalLabel) {
+            const map = new Map(entries);
+            const sortedDates = entries.map(([d]) => d).sort();
+            if (!sortedDates.length) throw new Error('No contribution dates found');
+
+            const first = new Date(sortedDates[0] + 'T00:00:00Z');
+            const last = new Date(sortedDates[sortedDates.length - 1] + 'T00:00:00Z');
+            const start = new Date(first);
+            start.setUTCDate(start.getUTCDate() - start.getUTCDay());
+
+            const weeks = [];
+            const cur = new Date(start);
+            while (cur <= last) {
+              const col = [];
+              for (let r = 0; r < 7; r++) {
+                const iso = cur.toISOString().slice(0, 10);
+                if (cur >= first && cur <= last && map.has(iso)) {
+                  col.push({ date: iso, level: map.get(iso), m: cur.getUTCMonth(), dom: cur.getUTCDate() });
+                } else {
+                  col.push(null);
+                }
+                cur.setUTCDate(cur.getUTCDate() + 1);
+              }
+              weeks.push(col);
+            }
+
+            const left = 44, top = 36, size = 11, gap = 3, step = size + gap;
+            const width = left + weeks.length * step - gap + 18;
+            const height = 168;
+            const font = "-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif";
+
+            let monthSvg = '';
+            let lastLabelX = -100;
+            let prevMonth = -1;
+            weeks.forEach((col, w) => {
+              const firstValid = col.find(Boolean);
+              if (!firstValid) return;
+              const m = firstValid.m;
+              if (m !== prevMonth) {
+                const x = left + w * step;
+                if (w === 0 && firstValid.dom > 20) {
+                  prevMonth = m;
+                  return;
+                }
+                if (x - lastLabelX >= 32) {
+                  monthSvg += `<text x="${x}" y="25" fill="#a1a1aa" font-family="${font}" font-size="11">${monthNames[m]}</text>`;
+                  lastLabelX = x;
+                }
+                prevMonth = m;
+              }
+            });
+
+            let cellsSvg = '';
+            weeks.forEach((col, w) => {
+              col.forEach((cell, r) => {
+                if (!cell) return;
+                const x = left + w * step;
+                const y = top + r * step;
+                const fill = palette[cell.level] || palette[0];
+                cellsSvg += `<rect x="${x}" y="${y}" width="${size}" height="${size}" rx="2" fill="${fill}"><title>${cell.date}</title></rect>`;
+              });
+            });
+
+            const dayRows = [[1, 'Mon'], [3, 'Wed'], [5, 'Fri']].map(([r, label]) =>
+              `<text x="14" y="${top + r * step + 9}" fill="#71717a" font-family="${font}" font-size="10">${label}</text>`
+            ).join('');
+
+            const lx = width - 140;
+            const legendSquares = palette.map((c, i) =>
+              `<rect x="${lx + 28 + i * 14}" y="141" width="11" height="11" rx="2" fill="${c}"/>`
+            ).join('');
+
+            return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="100%" role="img" aria-label="Hatim Malak Commit Heatmap">
+            <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="8" fill="#0a0a0a" stroke="#262626"/>
+            ${monthSvg}
+            ${dayRows}
+            ${cellsSvg}
+            <text x="${left}" y="150" fill="#71717a" font-family="${font}" font-size="11">${totalLabel}</text>
+            <text x="${lx}" y="150" fill="#71717a" font-family="${font}" font-size="10">Less</text>
+            ${legendSquares}
+            <text x="${lx + 102}" y="150" fill="#71717a" font-family="${font}" font-size="10">More</text>
+          </svg>\n`;
+          }
+
+          (async () => {
+            let data = await fetchFromProfilePage().catch(() => ({ entries: [], totalLabel: '' }));
+            if (!data.entries.length) {
+              data = await fetchFromGraphQL();
+            }
+            const svg = buildSvg(data.entries, data.totalLabel);
+            fs.writeFileSync('commit-graph.svg', svg, 'utf8');
+            console.log(`Generated commit-graph.svg (${data.entries.length} days)`);
+          })();
+          EOF
+
+      - name: Commit updated commit-graph.svg
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add commit-graph.svg
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update monochrome commit graph"
+            git push
+          else
+            echo "No changes to commit-graph.svg"
+          fi
