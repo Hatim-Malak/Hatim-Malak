@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝╚═╝     ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-### Founding Engineer · Backend Systems · Applied AI
+### Full-Stack & Backend Engineer · Applied AI Systems
 
 `B.Tech IT (2028)` · `Indore, India` · `Open to Internships & Collaborations`
 
@@ -26,7 +26,7 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-Backend-111111?style=flat-square&logo=springboot&logoColor=FFFFFF&labelColor=000000)
 ![FastAPI](https://img.shields.io/badge/FastAPI-AI_Services-111111?style=flat-square&logo=fastapi&logoColor=FFFFFF&labelColor=000000)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Data-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF&labelColor=000000)
-![Docker](https://img.shields.io/badge/Docker-Infra-111111?style=flat-square&logo=docker&logoColor=FFFFFF&labelColor=000000)
+![React](https://img.shields.io/badge/React-Frontend-111111?style=flat-square&logo=react&logoColor=FFFFFF&labelColor=000000)
 ![Profile Views](https://komarev.com/ghpvc/?username=Hatim-Malak&color=111111&labelColor=000000&style=flat-square&label=VIEWS)
 
 </div>
@@ -38,9 +38,9 @@
 ```java
 public final class HatimMalak {
 
-    String role      = "Founding Engineer @ CollZap · Backend & AI Engineer";
+    String role      = "Backend & Full-Stack Engineer · Applied AI";
     String[] core    = {"Java", "Spring Boot", "Node.js", "Python", "FastAPI", "React"};
-    String infra     = "PostgreSQL · JWT Auth · AWS EC2 · Docker · Nginx · CI/CD · k6";
+    String data      = "PostgreSQL · MongoDB · MySQL · JWT Auth";
     String ai        = "LangChain · LangGraph · RAG · Vector Search · CrewAI";
     String portfolio = "https://hatim-porfolio.vercel.app/";
     String mantra    = "My magic is never giving up.";
@@ -51,83 +51,18 @@ public final class HatimMalak {
 }
 ```
 
-> I design **production backend services** (Java/Spring Boot & Node.js) and integrate **applied AI pipelines** as reliable, testable systems—from stateless auth and PostgreSQL schemas to containerized EC2 deployments and Grafana k6 load testing.
+> I design **production backend services** (Java/Spring Boot & Node.js) and integrate **applied AI pipelines** as reliable, testable systems—from stateless authentication and relational data modeling to real-time interfaces and RAG workflows.
 
 ---
 
-## `02 // experience`
+## `02 // technical_stack`
 
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### `01` · Founding Engineer — [CollZap](https://collzap.com)
-`2026 — Present · India`
-
-- Building and maintaining a production campus networking platform with **React, Java, Spring Boot & PostgreSQL** (verification, peer matching, profiles, real-time chat)
-- Engineered **REST APIs, JWT auth & refresh token workflows**
-- Managing **AWS EC2, Docker, Nginx & automated CI/CD** pipelines
-- Running **Grafana k6** load tests to isolate bottlenecks and optimize API latency
-
-</td>
-<td valign="top" width="50%">
-
-### `02` · Trainee Intern — Parakozm
-`Sep 2025 — Oct 2025 · Full Stack Web Development`
-
-- Built responsive **React** interfaces paired with **Node.js & Express.js** backend services
-- Integrated REST APIs and database workflows across production features
-- Collaborated on UI responsiveness and end-to-end usability improvements
-
-</td>
-</tr>
-</table>
-
----
-
-## `03 // technical_stack`
-
-<table>
-<tr>
-<td valign="top" width="33.3%">
-
-#### Languages & Core
-```text
-Java          ████████████  Primary
-Python        ██████████░░  AI / FastAPI
-JavaScript    █████████░░░  Full Stack
-C++ / C       ██████░░░░░░  Systems / DSA
-```
-
-</td>
-<td valign="top" width="33.3%">
-
-#### Backend, Data & Infra
-```text
-Spring Boot       ■ Core Services
-Node / Express    ■ REST / Realtime
-PostgreSQL/MySQL  ■ Relational Data
-JWT & Cookies     ■ Auth & Sessions
-Docker / Nginx    ■ AWS EC2 / CI/CD
-Grafana k6        ■ Load Testing
-```
-
-</td>
-<td valign="top" width="33.3%">
-
-#### AI & Frontend
-```text
-LangChain         ◆ RAG & Tools
-LangGraph         ◆ Stateful Agents
-LangSmith / Crew  ◆ Eval & Multi-Agent
-Vector Search     ◆ Local & Cloud
-React / Tailwind  ◆ Responsive UI
-Socket.IO / WS    ◆ Live Streams
-```
-
-</td>
-</tr>
-</table>
+| Layer | Technologies |
+| :--- | :--- |
+| **Languages** | `Java` · `Python` · `JavaScript` · `C++` · `C` |
+| **Backend & Data** | `Spring Boot` · `Node.js` · `Express.js` · `FastAPI` · `PostgreSQL` · `MongoDB` · `MySQL` · `JWT & Cookies` |
+| **AI Systems** | `LangChain` · `LangGraph` · `LangSmith` · `CrewAI` · `Vector Embeddings` · `RAG Pipelines` · `HuggingFace` |
+| **Frontend & Realtime** | `React` · `Tailwind CSS` · `Zustand` · `Socket.IO` · `Framer Motion` |
 
 <div align="center">
 
@@ -140,16 +75,15 @@ Socket.IO / WS    ◆ Live Streams
 ![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFFFFF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF)
 ![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=FFFFFF)
-![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFFFFF)
-![Nginx](https://img.shields.io/badge/Nginx-111111?style=flat-square&logo=nginx&logoColor=FFFFFF)
-![Grafana k6](https://img.shields.io/badge/Grafana_k6-111111?style=flat-square&logo=grafana&logoColor=FFFFFF)
+![MySQL](https://img.shields.io/badge/MySQL-111111?style=flat-square&logo=mysql&logoColor=FFFFFF)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=FFFFFF)
 ![LangChain](https://img.shields.io/badge/LangChain-111111?style=flat-square&logo=langchain&logoColor=FFFFFF)
 
 </div>
 
 ---
 
-## `04 // selected_systems`
+## `03 // selected_systems`
 
 <table>
 <tr>
@@ -214,22 +148,22 @@ Socket.IO / WS    ◆ Live Streams
 
 ---
 
-## `05 // engineering_ethos`
+## `04 // engineering_ethos`
 
 ```text
-01. Reliability before hype    ──▶ Strong auth, clean schemas, and measurable load limits come first.
-02. Treat AI as a real service ──▶ Typed FastAPI boundaries, graph routing, and deterministic fallbacks.
-03. Ship & measure             ──▶ Dockerize, automate CI/CD, benchmark with k6, iterate in production.
+01. Reliability before hype    ──▶ Clean data models, strict auth boundaries, and predictable APIs come first.
+02. Treat AI as a real service ──▶ Typed FastAPI services, graph routing, and grounded retrieval pipelines.
+03. Build end-to-end           ──▶ From relational & vector schemas to responsive, interactive interfaces.
 ```
 
 ---
 
-## `06 // github_telemetry`
+## `05 // github_telemetry`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hatim-Malak&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=a1a1aa&ring_color=ffffff&rank_icon=github" alt="Hatim Malak GitHub Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hatim-Malak&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a1a1aa&langs_count=6" alt="Top Languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Hatim-Malak&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=a1a1aa&ring_color=ffffff&rank_icon=github" alt="Hatim Malak GitHub Stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hatim-Malak&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a1a1aa&langs_count=6" alt="Top Languages" />
 
 <br/><br/>
 
@@ -237,7 +171,7 @@ Socket.IO / WS    ◆ Live Streams
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Hatim-Malak&bg_color=0a0a0a&color=a1a1aa&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=true" alt="Contribution Graph" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hatim-Malak&bg_color=0a0a0a&color=a1a1aa&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=true" alt="Contribution Graph" />
 
 </div>
 
@@ -247,7 +181,7 @@ Socket.IO / WS    ◆ Live Streams
 
 ### Let's Build Something Meaningful
 
-Looking for **backend engineering internships, founding-team roles, and open-source collaborations**.
+Looking for **backend & full-stack engineering internships, AI tooling projects, and open-source collaborations**.
 
 [![Portfolio](https://img.shields.io/badge/Visit_Portfolio-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000)](https://hatim-porfolio.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/hatim-malak-8ba254279/)
