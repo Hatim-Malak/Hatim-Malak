@@ -63,11 +63,11 @@ public final class HatimMalak {
 
 #### Languages
 ```text
-// ---------------------------
-Java       ███████ Core
-Python     ██████░ AI
-JavaScript █████░░ Web
-C++ / C    ████░░░ DSA
+// -------------------------------
+Java       ████████  Core
+Python     ███████░  AI
+JavaScript ██████░░  Web
+C++ / C    █████░░░  DSA
 ```
 
 </td>
@@ -75,13 +75,13 @@ C++ / C    ████░░░ DSA
 
 #### Backend & Data
 ```text
-// ---------------------------
-Spring Boot  ■ Services
-Node / Exp   ■ REST API
-FastAPI      ■ AI APIs
-PostgreSQL   ■ SQL DB
-MongoDB      ■ NoSQL DB
-JWT / Auth   ■ Sessions
+// -------------------------------
+Spring Boot   ■ Services
+Node / Exp    ■ REST API
+FastAPI       ■ AI APIs
+PostgreSQL    ■ SQL DB
+MongoDB       ■ NoSQL DB
+JWT / Auth    ■ Sessions
 ```
 
 </td>
@@ -89,13 +89,13 @@ JWT / Auth   ■ Sessions
 
 #### AI & Frontend
 ```text
-// ---------------------------
-LangChain   ◆ RAG/Tools
-LangGraph   ◆ Agents
-LangSmith   ◆ Tracing
-CrewAI      ◆ Multi-AI
-React / TW  ◆ Frontend
-Socket.IO   ◆ Realtime
+// -------------------------------
+LangChain    ◆ RAG / Tools
+LangGraph    ◆ Agents
+LangSmith    ◆ Tracing
+CrewAI       ◆ Multi-AI
+React / TW   ◆ Frontend
+Socket.IO    ◆ Realtime
 ```
 
 </td>
@@ -198,16 +198,13 @@ Socket.IO   ◆ Realtime
 
 <div align="center">
 
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Hatim-Malak&show_icons=true&hide_border=true&bg_color=0a0a0a&title_color=ffffff&icon_color=ffffff&text_color=a1a1aa&ring_color=ffffff&rank_icon=github" alt="Hatim Malak GitHub Stats" />
-<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Hatim-Malak&layout=compact&hide_border=true&bg_color=0a0a0a&title_color=ffffff&text_color=a1a1aa&langs_count=6" alt="Top Languages" />
-
-<br/><br/>
-
 <img src="https://github-readme-streak-stats.herokuapp.com?user=Hatim-Malak&hide_border=true&background=0a0a0a&stroke=262626&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=a1a1aa&dates=71717a" alt="GitHub Streak" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Hatim-Malak&bg_color=0a0a0a&color=a1a1aa&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=true" alt="Contribution Graph" />
+<a href="https://github.com/Hatim-Malak">
+  <img width="100%" src="https://ghchart.rshah.org/27272a/Hatim-Malak" alt="Hatim Malak Commit Heatmap" />
+</a>
 
 </div>
 
