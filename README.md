@@ -57,12 +57,47 @@ public final class HatimMalak {
 
 ## `02 // technical_stack`
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages** | `Java` · `Python` · `JavaScript` · `C++` · `C` |
-| **Backend & Data** | `Spring Boot` · `Node.js` · `Express.js` · `FastAPI` · `PostgreSQL` · `MongoDB` · `MySQL` · `JWT & Cookies` |
-| **AI Systems** | `LangChain` · `LangGraph` · `LangSmith` · `CrewAI` · `Vector Embeddings` · `RAG Pipelines` · `HuggingFace` |
-| **Frontend & Realtime** | `React` · `Tailwind CSS` · `Zustand` · `Socket.IO` · `Framer Motion` |
+<table>
+<tr>
+<td valign="top" width="33.3%">
+
+#### Languages
+```text
+Java      ███████ Core
+Python    ██████░ AI
+JS        █████░░ Web
+C++ / C   ████░░░ DSA
+```
+
+</td>
+<td valign="top" width="33.3%">
+
+#### Backend & Data
+```text
+Spring Boot ■ Services
+Node / Exp  ■ REST API
+FastAPI     ■ AI APIs
+PostgreSQL  ■ SQL DB
+MongoDB     ■ NoSQL DB
+JWT / Auth  ■ Sessions
+```
+
+</td>
+<td valign="top" width="33.3%">
+
+#### AI & Frontend
+```text
+LangChain  ◆ RAG/Tools
+LangGraph  ◆ Agents
+LangSmith  ◆ Tracing
+CrewAI     ◆ Multi-AI
+React / TW ◆ Frontend
+Socket.IO  ◆ Realtime
+```
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -150,11 +185,9 @@ public final class HatimMalak {
 
 ## `04 // engineering_ethos`
 
-```text
-01. Reliability before hype    ──▶ Clean data models, strict auth boundaries, and predictable APIs come first.
-02. Treat AI as a real service ──▶ Typed FastAPI services, graph routing, and grounded retrieval pipelines.
-03. Build end-to-end           ──▶ From relational & vector schemas to responsive, interactive interfaces.
-```
+- **Reliability before hype** — Clean data models, strict auth boundaries, and predictable APIs come first.
+- **Treat AI as a real service** — Typed FastAPI boundaries, graph routing, and grounded retrieval pipelines.
+- **Build end-to-end** — From relational and vector schemas to responsive, interactive interfaces.
 
 ---
 
