@@ -1,8 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,100:000000&height=175&section=header&text=HATIM%20MALAK&fontSize=56&fontColor=ffffff&fontAlignY=42&desc=Full-Stack%20%7C%20Backend%20Engineer%20%7C%20Applied%20AI&descSize=16&descAlignY=69&animation=fadeIn" alt="Hatim Malak Banner" />
+```text
+██╗  ██╗ █████╗ ████████╗██╗███╗   ███╗    ███╗   ███╗ █████╗ ██╗      █████╗ ██╗  ██╗
+██║  ██║██╔══██╗╚══██╔══╝██║████╗ ████║    ████╗ ████║██╔══██╗██║     ██╔══██╗██║ ██╔╝
+███████║███████║   ██║   ██║██╔████╔██║    ██╔████╔██║███████║██║     ███████║█████╔╝ 
+██╔══██║██╔══██║   ██║   ██║██║╚██╔╝██║    ██║╚██╔╝██║██╔══██║██║     ██╔══██║██╔═██╗ 
+██║  ██║██║  ██║   ██║   ██║██║ ╚═╝ ██║    ██║ ╚═╝ ██║██║  ██║███████╗██║  ██║██║  ██╗
+╚═╝  ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝╚═╝     ╚═╝    ╚═╝     ╚═╝╚═╝  ╚═╝╚══════╝╚═╝  ╚═╝╚═╝  ╚═╝
+```
 
-<br/><br/>
+### Full-Stack & Backend Engineer · Applied AI Systems
 
 `B.Tech IT (2028)` · `Indore, India` · `Open to Internships & Collaborations`
 
